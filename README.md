@@ -11,14 +11,54 @@ Duka Electronics generated KES 71.79 million in revenue from 1,000 transactions 
 
 ### Recommendations
 
-- Provide targeted academic support to learners in the at-risk group.
-- Encourage consistent attendance and effective study habits.
-- Investigate factors contributing to school-type and county-level differences.
-- Monitor learner progress regularly.
+1. **Provide targeted academic support:** Identify learners with average scores below 60 and provide structured Mathematics support, supervised revision and regular progress assessments.
+
+2. **Strengthen attendance and study habits:** Monitor attendance, follow up on persistent absenteeism and encourage consistent study routines. Evaluate progress through regular assessments.
 
 ### Limitations
 
 The dataset is synthetic. Correlation does not establish causation, and the performance thresholds are analytical choices rather than official examination standards.
+
+## How to Run the Notebooks
+
+### Requirements
+- Python 3
+- Jupyter Notebook or JupyterLab
+- pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+
+### Setup
+
+Open a terminal in the project folder and install the required libraries:
+
+```bash
+pip install pandas numpy matplotlib seaborn scipy jupyter
+```
+
+Start JupyterLab:
+
+```bash
+jupyter lab
+```
+
+### Notebook execution order
+
+1. Open `student_eda.ipynb` and run all cells from top to bottom.
+2. Open `board_report.ipynb` and run all cells from top to bottom.
+
+Ensure the required input datasets and project files are available in their expected folders before running the notebooks.
+
+### Required Project Files
+
+- `student_eda.ipynb` – Student performance analysis.
+- `board_report.ipynb` – Duka Electronics board analysis.
+- Input CSV datasets used by the notebooks.
+- `figures/` – Generated student analysis charts.
+- `reports/duka_board_report.png` – Duka board report image.
+- Other supporting project files and outputs referenced by the notebooks.
 
 ## Duka Electronics Board Report
 
